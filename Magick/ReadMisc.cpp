@@ -28,7 +28,7 @@
 
 #define kPluginName "ReadMisc"
 #define kPluginGrouping "Image/Readers"
-#define kPluginIdentifier "fr.inria.openfx.ReadMisc"
+#define kPluginIdentifier "io.github.opennucleon.openfx.ReadMisc"
 #define kPluginVersionMajor 1
 #define kPluginVersionMinor 2
 #define kPluginEvaluation 80 // less than ReadOIIO

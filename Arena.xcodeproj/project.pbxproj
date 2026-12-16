@@ -105,14 +105,14 @@
 		AC7F586D1DA40E7D00939A29 /* ReadKrita.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AC7F57391DA40DA900939A29 /* ReadKrita.cpp */; };
 		AC7F586F1DA40E8300939A29 /* ReadSVG.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AC7F573B1DA40DA900939A29 /* ReadSVG.cpp */; };
 		AC7F58701DA40E8400939A29 /* TextFX.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AC7F573C1DA40DA900939A29 /* TextFX.cpp */; };
-		AC7F58711DA40E9400939A29 /* fr.inria.openfx.OpenRaster.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57281DA40DA900939A29 /* fr.inria.openfx.OpenRaster.png */; };
-		AC7F58721DA40E9400939A29 /* fr.inria.openfx.OpenRaster.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57291DA40DA900939A29 /* fr.inria.openfx.OpenRaster.svg */; };
-		AC7F58731DA40E9400939A29 /* fr.inria.openfx.ReadCDR.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572A1DA40DA900939A29 /* fr.inria.openfx.ReadCDR.png */; };
-		AC7F58741DA40E9400939A29 /* fr.inria.openfx.ReadCDR.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572B1DA40DA900939A29 /* fr.inria.openfx.ReadCDR.svg */; };
-		AC7F58751DA40E9400939A29 /* fr.inria.openfx.ReadKrita.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572C1DA40DA900939A29 /* fr.inria.openfx.ReadKrita.png */; };
-		AC7F58761DA40E9400939A29 /* fr.inria.openfx.ReadKrita.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572D1DA40DA900939A29 /* fr.inria.openfx.ReadKrita.svg */; };
-		AC7F58771DA40E9400939A29 /* fr.inria.openfx.ReadPDF.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572E1DA40DA900939A29 /* fr.inria.openfx.ReadPDF.png */; };
-		AC7F58781DA40E9400939A29 /* fr.inria.openfx.ReadPDF.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572F1DA40DA900939A29 /* fr.inria.openfx.ReadPDF.svg */; };
+		AC7F58711DA40E9400939A29 /* io.github.opennucleon.openfx.OpenRaster.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57281DA40DA900939A29 /* io.github.opennucleon.openfx.OpenRaster.png */; };
+		AC7F58721DA40E9400939A29 /* io.github.opennucleon.openfx.OpenRaster.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57291DA40DA900939A29 /* io.github.opennucleon.openfx.OpenRaster.svg */; };
+		AC7F58731DA40E9400939A29 /* io.github.opennucleon.openfx.ReadCDR.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572A1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadCDR.png */; };
+		AC7F58741DA40E9400939A29 /* io.github.opennucleon.openfx.ReadCDR.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572B1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadCDR.svg */; };
+		AC7F58751DA40E9400939A29 /* io.github.opennucleon.openfx.ReadKrita.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572C1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadKrita.png */; };
+		AC7F58761DA40E9400939A29 /* io.github.opennucleon.openfx.ReadKrita.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572D1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadKrita.svg */; };
+		AC7F58771DA40E9400939A29 /* io.github.opennucleon.openfx.ReadPDF.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572E1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadPDF.png */; };
+		AC7F58781DA40E9400939A29 /* io.github.opennucleon.openfx.ReadPDF.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F572F1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadPDF.svg */; };
 		AC7F58791DA40E9400939A29 /* net.fxarena.openfx.ReadSVG.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57331DA40DA900939A29 /* net.fxarena.openfx.ReadSVG.png */; };
 		AC7F587A1DA40E9400939A29 /* net.fxarena.openfx.ReadSVG.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57341DA40DA900939A29 /* net.fxarena.openfx.ReadSVG.svg */; };
 		AC7F587B1DA40E9400939A29 /* net.fxarena.openfx.Text.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57351DA40DA900939A29 /* net.fxarena.openfx.Text.png */; };
@@ -122,8 +122,8 @@
 		AC7F587F1DA40EC500939A29 /* Edges.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AC7F57471DA40DB300939A29 /* Edges.cpp */; };
 		AC7F58801DA40ECA00939A29 /* Extra.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57481DA40DB300939A29 /* Extra.png */; };
 		AC7F58811DA40ECE00939A29 /* Extra.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F57491DA40DB300939A29 /* Extra.svg */; };
-		AC7F58821DA40ED000939A29 /* fr.inria.openfx.ReadMisc.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F574A1DA40DB300939A29 /* fr.inria.openfx.ReadMisc.png */; };
-		AC7F58831DA40ED200939A29 /* fr.inria.openfx.ReadMisc.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F574B1DA40DB300939A29 /* fr.inria.openfx.ReadMisc.svg */; };
+		AC7F58821DA40ED000939A29 /* io.github.opennucleon.openfx.ReadMisc.png in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F574A1DA40DB300939A29 /* io.github.opennucleon.openfx.ReadMisc.png */; };
+		AC7F58831DA40ED200939A29 /* io.github.opennucleon.openfx.ReadMisc.svg in CopyFiles */ = {isa = PBXBuildFile; fileRef = AC7F574B1DA40DB300939A29 /* io.github.opennucleon.openfx.ReadMisc.svg */; };
 		AC7F58841DA40EE600939A29 /* Implode.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AC7F57571DA40DB300939A29 /* Implode.cpp */; };
 		AC7F58851DA40EE900939A29 /* MagickPlugin.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AC7F575A1DA40DB300939A29 /* MagickPlugin.cpp */; };
 		AC7F58861DA40EEC00939A29 /* Modulate.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AC7F575E1DA40DB300939A29 /* Modulate.cpp */; };
@@ -731,14 +731,14 @@
 			dstPath = "";
 			dstSubfolderSpec = 7;
 			files = (
-				AC7F58711DA40E9400939A29 /* fr.inria.openfx.OpenRaster.png in CopyFiles */,
-				AC7F58721DA40E9400939A29 /* fr.inria.openfx.OpenRaster.svg in CopyFiles */,
-				AC7F58731DA40E9400939A29 /* fr.inria.openfx.ReadCDR.png in CopyFiles */,
-				AC7F58741DA40E9400939A29 /* fr.inria.openfx.ReadCDR.svg in CopyFiles */,
-				AC7F58751DA40E9400939A29 /* fr.inria.openfx.ReadKrita.png in CopyFiles */,
-				AC7F58761DA40E9400939A29 /* fr.inria.openfx.ReadKrita.svg in CopyFiles */,
-				AC7F58771DA40E9400939A29 /* fr.inria.openfx.ReadPDF.png in CopyFiles */,
-				AC7F58781DA40E9400939A29 /* fr.inria.openfx.ReadPDF.svg in CopyFiles */,
+				AC7F58711DA40E9400939A29 /* io.github.opennucleon.openfx.OpenRaster.png in CopyFiles */,
+				AC7F58721DA40E9400939A29 /* io.github.opennucleon.openfx.OpenRaster.svg in CopyFiles */,
+				AC7F58731DA40E9400939A29 /* io.github.opennucleon.openfx.ReadCDR.png in CopyFiles */,
+				AC7F58741DA40E9400939A29 /* io.github.opennucleon.openfx.ReadCDR.svg in CopyFiles */,
+				AC7F58751DA40E9400939A29 /* io.github.opennucleon.openfx.ReadKrita.png in CopyFiles */,
+				AC7F58761DA40E9400939A29 /* io.github.opennucleon.openfx.ReadKrita.svg in CopyFiles */,
+				AC7F58771DA40E9400939A29 /* io.github.opennucleon.openfx.ReadPDF.png in CopyFiles */,
+				AC7F58781DA40E9400939A29 /* io.github.opennucleon.openfx.ReadPDF.svg in CopyFiles */,
 				AC7F58791DA40E9400939A29 /* net.fxarena.openfx.ReadSVG.png in CopyFiles */,
 				AC7F587A1DA40E9400939A29 /* net.fxarena.openfx.ReadSVG.svg in CopyFiles */,
 				AC7F587B1DA40E9400939A29 /* net.fxarena.openfx.Text.png in CopyFiles */,
@@ -789,8 +789,8 @@
 				AC7F58B41DA40F2700939A29 /* net.fxarena.openfx.Wave.svg in CopyFiles */,
 				AC7F58801DA40ECA00939A29 /* Extra.png in CopyFiles */,
 				AC7F58811DA40ECE00939A29 /* Extra.svg in CopyFiles */,
-				AC7F58821DA40ED000939A29 /* fr.inria.openfx.ReadMisc.png in CopyFiles */,
-				AC7F58831DA40ED200939A29 /* fr.inria.openfx.ReadMisc.svg in CopyFiles */,
+				AC7F58821DA40ED000939A29 /* io.github.opennucleon.openfx.ReadMisc.png in CopyFiles */,
+				AC7F58831DA40ED200939A29 /* io.github.opennucleon.openfx.ReadMisc.svg in CopyFiles */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -853,14 +853,14 @@
 		AC66E31D1E3B5A9700EE6BE0 /* lodepng.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = lodepng.cpp; sourceTree = "<group>"; };
 		AC66E31E1E3B5A9700EE6BE0 /* lodepng.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lodepng.h; sourceTree = "<group>"; };
 		AC66E31F1E3B5A9700EE6BE0 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
-		AC7F57281DA40DA900939A29 /* fr.inria.openfx.OpenRaster.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.OpenRaster.png; sourceTree = "<group>"; };
-		AC7F57291DA40DA900939A29 /* fr.inria.openfx.OpenRaster.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.OpenRaster.svg; sourceTree = "<group>"; };
-		AC7F572A1DA40DA900939A29 /* fr.inria.openfx.ReadCDR.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.ReadCDR.png; sourceTree = "<group>"; };
-		AC7F572B1DA40DA900939A29 /* fr.inria.openfx.ReadCDR.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.ReadCDR.svg; sourceTree = "<group>"; };
-		AC7F572C1DA40DA900939A29 /* fr.inria.openfx.ReadKrita.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.ReadKrita.png; sourceTree = "<group>"; };
-		AC7F572D1DA40DA900939A29 /* fr.inria.openfx.ReadKrita.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.ReadKrita.svg; sourceTree = "<group>"; };
-		AC7F572E1DA40DA900939A29 /* fr.inria.openfx.ReadPDF.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.ReadPDF.png; sourceTree = "<group>"; };
-		AC7F572F1DA40DA900939A29 /* fr.inria.openfx.ReadPDF.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.ReadPDF.svg; sourceTree = "<group>"; };
+		AC7F57281DA40DA900939A29 /* io.github.opennucleon.openfx.OpenRaster.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.OpenRaster.png; sourceTree = "<group>"; };
+		AC7F57291DA40DA900939A29 /* io.github.opennucleon.openfx.OpenRaster.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.OpenRaster.svg; sourceTree = "<group>"; };
+		AC7F572A1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadCDR.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.ReadCDR.png; sourceTree = "<group>"; };
+		AC7F572B1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadCDR.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.ReadCDR.svg; sourceTree = "<group>"; };
+		AC7F572C1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadKrita.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.ReadKrita.png; sourceTree = "<group>"; };
+		AC7F572D1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadKrita.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.ReadKrita.svg; sourceTree = "<group>"; };
+		AC7F572E1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadPDF.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.ReadPDF.png; sourceTree = "<group>"; };
+		AC7F572F1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadPDF.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.ReadPDF.svg; sourceTree = "<group>"; };
 		AC7F57301DA40DA900939A29 /* fx.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fx.h; sourceTree = "<group>"; };
 		AC7F57311DA40DA900939A29 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AC7F57321DA40DA900939A29 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
@@ -879,8 +879,8 @@
 		AC7F57471DA40DB300939A29 /* Edges.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Edges.cpp; sourceTree = "<group>"; };
 		AC7F57481DA40DB300939A29 /* Extra.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Extra.png; sourceTree = "<group>"; };
 		AC7F57491DA40DB300939A29 /* Extra.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = Extra.svg; sourceTree = "<group>"; };
-		AC7F574A1DA40DB300939A29 /* fr.inria.openfx.ReadMisc.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.ReadMisc.png; sourceTree = "<group>"; };
-		AC7F574B1DA40DB300939A29 /* fr.inria.openfx.ReadMisc.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.ReadMisc.svg; sourceTree = "<group>"; };
+		AC7F574A1DA40DB300939A29 /* io.github.opennucleon.openfx.ReadMisc.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.ReadMisc.png; sourceTree = "<group>"; };
+		AC7F574B1DA40DB300939A29 /* io.github.opennucleon.openfx.ReadMisc.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.ReadMisc.svg; sourceTree = "<group>"; };
 		AC7F574D1DA40DB300939A29 /* HaldCLUT.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = HaldCLUT.cpp; sourceTree = "<group>"; };
 		AC7F574E1DA40DB300939A29 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AC7F574F1DA40DB300939A29 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
@@ -1369,7 +1369,7 @@
 		ACE3CB221BB7E19B0042BAF9 /* ofxMemory.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxMemory.h; sourceTree = "<group>"; };
 		ACE3CB231BB7E19B0042BAF9 /* ofxMessage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxMessage.h; sourceTree = "<group>"; };
 		ACE3CB241BB7E19B0042BAF9 /* ofxMultiThread.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxMultiThread.h; sourceTree = "<group>"; };
-		ACE3CB251BB7E19B0042BAF9 /* ofxNatron.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxNatron.h; sourceTree = "<group>"; };
+		ACE3CB251BB7E19B0042BAF9 /* ofxNucleon.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxNucleon.h; sourceTree = "<group>"; };
 		ACE3CB261BB7E19B0042BAF9 /* ofxOld.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxOld.h; sourceTree = "<group>"; };
 		ACE3CB271BB7E19B0042BAF9 /* ofxOpenGLRender.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxOpenGLRender.h; sourceTree = "<group>"; };
 		ACE3CB281BB7E19B0042BAF9 /* ofxParam.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxParam.h; sourceTree = "<group>"; };
@@ -1505,10 +1505,10 @@
 		ACE3CBC31BB7E19B0042BAF9 /* .gitmodules */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitmodules; sourceTree = "<group>"; };
 		ACE3CBC41BB7E19B0042BAF9 /* .travis-coverity-scan-build.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = ".travis-coverity-scan-build.sh"; sourceTree = "<group>"; };
 		ACE3CBC51BB7E19B0042BAF9 /* .travis.yml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .travis.yml; sourceTree = "<group>"; };
-		ACE3CBC71BB7E19B0042BAF9 /* fr.inria.openfx.ReadEXR.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.ReadEXR.png; sourceTree = "<group>"; };
-		ACE3CBC81BB7E19B0042BAF9 /* fr.inria.openfx.ReadEXR.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.ReadEXR.svg; sourceTree = "<group>"; };
-		ACE3CBC91BB7E19B0042BAF9 /* fr.inria.openfx.WriteEXR.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.WriteEXR.png; sourceTree = "<group>"; };
-		ACE3CBCA1BB7E19B0042BAF9 /* fr.inria.openfx.WriteEXR.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.WriteEXR.svg; sourceTree = "<group>"; };
+		ACE3CBC71BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadEXR.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.ReadEXR.png; sourceTree = "<group>"; };
+		ACE3CBC81BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadEXR.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.ReadEXR.svg; sourceTree = "<group>"; };
+		ACE3CBC91BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteEXR.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.WriteEXR.png; sourceTree = "<group>"; };
+		ACE3CBCA1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteEXR.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.WriteEXR.svg; sourceTree = "<group>"; };
 		ACE3CBCB1BB7E19B0042BAF9 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		ACE3CBCC1BB7E19B0042BAF9 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
 		ACE3CBCD1BB7E19B0042BAF9 /* PluginRegistration.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = PluginRegistration.cpp; sourceTree = "<group>"; };
@@ -1519,10 +1519,10 @@
 		ACE3CBD31BB7E19B0042BAF9 /* FFmpegCompat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FFmpegCompat.h; sourceTree = "<group>"; };
 		ACE3CBD41BB7E19B0042BAF9 /* FFmpegFile.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = FFmpegFile.cpp; sourceTree = "<group>"; };
 		ACE3CBD51BB7E19B0042BAF9 /* FFmpegFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FFmpegFile.h; sourceTree = "<group>"; };
-		ACE3CBD61BB7E19B0042BAF9 /* fr.inria.openfx.ReadFFmpeg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.ReadFFmpeg.png; sourceTree = "<group>"; };
-		ACE3CBD71BB7E19B0042BAF9 /* fr.inria.openfx.ReadFFmpeg.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.ReadFFmpeg.svg; sourceTree = "<group>"; };
-		ACE3CBD81BB7E19B0042BAF9 /* fr.inria.openfx.WriteFFmpeg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.WriteFFmpeg.png; sourceTree = "<group>"; };
-		ACE3CBD91BB7E19B0042BAF9 /* fr.inria.openfx.WriteFFmpeg.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.WriteFFmpeg.svg; sourceTree = "<group>"; };
+		ACE3CBD61BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadFFmpeg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.ReadFFmpeg.png; sourceTree = "<group>"; };
+		ACE3CBD71BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadFFmpeg.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.ReadFFmpeg.svg; sourceTree = "<group>"; };
+		ACE3CBD81BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteFFmpeg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.WriteFFmpeg.png; sourceTree = "<group>"; };
+		ACE3CBD91BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteFFmpeg.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.WriteFFmpeg.svg; sourceTree = "<group>"; };
 		ACE3CBDA1BB7E19B0042BAF9 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		ACE3CBDB1BB7E19B0042BAF9 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
 		ACE3CBDC1BB7E19B0042BAF9 /* PluginRegistration.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = PluginRegistration.cpp; sourceTree = "<group>"; };
@@ -1579,14 +1579,14 @@
 		ACE3CC171BB7E19B0042BAF9 /* OCIOLookTransform.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = OCIOLookTransform.cpp; sourceTree = "<group>"; };
 		ACE3CC181BB7E19B0042BAF9 /* OCIOLookTransform.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OCIOLookTransform.h; sourceTree = "<group>"; };
 		ACE3CC191BB7E19B0042BAF9 /* PluginRegistration.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = PluginRegistration.cpp; sourceTree = "<group>"; };
-		ACE3CC1B1BB7E19B0042BAF9 /* fr.inria.openfx.OIIOResize.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.OIIOResize.png; sourceTree = "<group>"; };
-		ACE3CC1C1BB7E19B0042BAF9 /* fr.inria.openfx.OIIOResize.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.OIIOResize.svg; sourceTree = "<group>"; };
-		ACE3CC1D1BB7E19B0042BAF9 /* fr.inria.openfx.OIIOText.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.OIIOText.png; sourceTree = "<group>"; };
-		ACE3CC1E1BB7E19B0042BAF9 /* fr.inria.openfx.OIIOText.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.OIIOText.svg; sourceTree = "<group>"; };
-		ACE3CC1F1BB7E19B0042BAF9 /* fr.inria.openfx.ReadOIIO.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.ReadOIIO.png; sourceTree = "<group>"; };
-		ACE3CC201BB7E19B0042BAF9 /* fr.inria.openfx.ReadOIIO.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.ReadOIIO.svg; sourceTree = "<group>"; };
-		ACE3CC211BB7E19B0042BAF9 /* fr.inria.openfx.WriteOIIO.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.WriteOIIO.png; sourceTree = "<group>"; };
-		ACE3CC221BB7E19B0042BAF9 /* fr.inria.openfx.WriteOIIO.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.WriteOIIO.svg; sourceTree = "<group>"; };
+		ACE3CC1B1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.OIIOResize.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.OIIOResize.png; sourceTree = "<group>"; };
+		ACE3CC1C1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.OIIOResize.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.OIIOResize.svg; sourceTree = "<group>"; };
+		ACE3CC1D1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.OIIOText.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.OIIOText.png; sourceTree = "<group>"; };
+		ACE3CC1E1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.OIIOText.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.OIIOText.svg; sourceTree = "<group>"; };
+		ACE3CC1F1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadOIIO.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.ReadOIIO.png; sourceTree = "<group>"; };
+		ACE3CC201BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadOIIO.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.ReadOIIO.svg; sourceTree = "<group>"; };
+		ACE3CC211BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteOIIO.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.WriteOIIO.png; sourceTree = "<group>"; };
+		ACE3CC221BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteOIIO.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.WriteOIIO.svg; sourceTree = "<group>"; };
 		ACE3CC231BB7E19B0042BAF9 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		ACE3CC241BB7E19B0042BAF9 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
 		ACE3CC251BB7E19B0042BAF9 /* OIIOResize.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = OIIOResize.cpp; sourceTree = "<group>"; };
@@ -1933,7 +1933,7 @@
 		ACE3CDB01BB7E19C0042BAF9 /* ofxMemory.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxMemory.h; sourceTree = "<group>"; };
 		ACE3CDB11BB7E19C0042BAF9 /* ofxMessage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxMessage.h; sourceTree = "<group>"; };
 		ACE3CDB21BB7E19C0042BAF9 /* ofxMultiThread.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxMultiThread.h; sourceTree = "<group>"; };
-		ACE3CDB31BB7E19C0042BAF9 /* ofxNatron.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxNatron.h; sourceTree = "<group>"; };
+		ACE3CDB31BB7E19C0042BAF9 /* ofxNucleon.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxNucleon.h; sourceTree = "<group>"; };
 		ACE3CDB41BB7E19C0042BAF9 /* ofxOld.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxOld.h; sourceTree = "<group>"; };
 		ACE3CDB51BB7E19C0042BAF9 /* ofxOpenGLRender.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxOpenGLRender.h; sourceTree = "<group>"; };
 		ACE3CDB61BB7E19C0042BAF9 /* ofxParam.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ofxParam.h; sourceTree = "<group>"; };
@@ -2048,10 +2048,10 @@
 		ACE3CE391BB7E19C0042BAF9 /* index.html */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.html.documentation; path = index.html; sourceTree = "<group>"; };
 		ACE3CE3A1BB7E19C0042BAF9 /* index.html */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
 		ACE3CE3B1BB7E19C0042BAF9 /* OFXLogo.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = OFXLogo.gif; sourceTree = "<group>"; };
-		ACE3CE3D1BB7E19C0042BAF9 /* fr.inria.openfx.ReadPFM.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.ReadPFM.png; sourceTree = "<group>"; };
-		ACE3CE3E1BB7E19C0042BAF9 /* fr.inria.openfx.ReadPFM.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.ReadPFM.svg; sourceTree = "<group>"; };
-		ACE3CE3F1BB7E19C0042BAF9 /* fr.inria.openfx.WritePFM.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.WritePFM.png; sourceTree = "<group>"; };
-		ACE3CE401BB7E19C0042BAF9 /* fr.inria.openfx.WritePFM.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.WritePFM.svg; sourceTree = "<group>"; };
+		ACE3CE3D1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.ReadPFM.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.ReadPFM.png; sourceTree = "<group>"; };
+		ACE3CE3E1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.ReadPFM.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.ReadPFM.svg; sourceTree = "<group>"; };
+		ACE3CE3F1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.WritePFM.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.WritePFM.png; sourceTree = "<group>"; };
+		ACE3CE401BB7E19C0042BAF9 /* io.github.opennucleon.openfx.WritePFM.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.WritePFM.svg; sourceTree = "<group>"; };
 		ACE3CE411BB7E19C0042BAF9 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		ACE3CE421BB7E19C0042BAF9 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
 		ACE3CE431BB7E19C0042BAF9 /* PluginRegistration.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = PluginRegistration.cpp; sourceTree = "<group>"; };
@@ -2060,16 +2060,16 @@
 		ACE3CE461BB7E19C0042BAF9 /* WritePFM.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = WritePFM.cpp; sourceTree = "<group>"; };
 		ACE3CE471BB7E19C0042BAF9 /* WritePFM.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WritePFM.h; sourceTree = "<group>"; };
 		ACE3CE481BB7E19C0042BAF9 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		ACE3CE4A1BB7E19C0042BAF9 /* fr.inria.openfx.RunScript.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.RunScript.png; sourceTree = "<group>"; };
-		ACE3CE4B1BB7E19C0042BAF9 /* fr.inria.openfx.RunScript.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.RunScript.svg; sourceTree = "<group>"; };
+		ACE3CE4A1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.RunScript.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.RunScript.png; sourceTree = "<group>"; };
+		ACE3CE4B1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.RunScript.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.RunScript.svg; sourceTree = "<group>"; };
 		ACE3CE4C1BB7E19C0042BAF9 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		ACE3CE4D1BB7E19C0042BAF9 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
 		ACE3CE4E1BB7E19C0042BAF9 /* PluginRegistration.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = PluginRegistration.cpp; sourceTree = "<group>"; };
 		ACE3CE4F1BB7E19C0042BAF9 /* pstream.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pstream.h; sourceTree = "<group>"; };
 		ACE3CE501BB7E19C0042BAF9 /* RunScript.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = RunScript.cpp; sourceTree = "<group>"; };
 		ACE3CE511BB7E19C0042BAF9 /* RunScript.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RunScript.h; sourceTree = "<group>"; };
-		ACE3CE531BB7E19C0042BAF9 /* fr.inria.openfx.SeExpr.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fr.inria.openfx.SeExpr.png; sourceTree = "<group>"; };
-		ACE3CE541BB7E19C0042BAF9 /* fr.inria.openfx.SeExpr.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = fr.inria.openfx.SeExpr.svg; sourceTree = "<group>"; };
+		ACE3CE531BB7E19C0042BAF9 /* io.github.opennucleon.openfx.SeExpr.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = io.github.opennucleon.openfx.SeExpr.png; sourceTree = "<group>"; };
+		ACE3CE541BB7E19C0042BAF9 /* io.github.opennucleon.openfx.SeExpr.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = io.github.opennucleon.openfx.SeExpr.svg; sourceTree = "<group>"; };
 		ACE3CE551BB7E19C0042BAF9 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		ACE3CE561BB7E19C0042BAF9 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
 		ACE3CE571BB7E19C0042BAF9 /* PluginRegistration.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = PluginRegistration.cpp; sourceTree = "<group>"; };
@@ -2206,14 +2206,14 @@
 		AC7F57271DA40DA900939A29 /* Extra */ = {
 			isa = PBXGroup;
 			children = (
-				AC7F57281DA40DA900939A29 /* fr.inria.openfx.OpenRaster.png */,
-				AC7F57291DA40DA900939A29 /* fr.inria.openfx.OpenRaster.svg */,
-				AC7F572A1DA40DA900939A29 /* fr.inria.openfx.ReadCDR.png */,
-				AC7F572B1DA40DA900939A29 /* fr.inria.openfx.ReadCDR.svg */,
-				AC7F572C1DA40DA900939A29 /* fr.inria.openfx.ReadKrita.png */,
-				AC7F572D1DA40DA900939A29 /* fr.inria.openfx.ReadKrita.svg */,
-				AC7F572E1DA40DA900939A29 /* fr.inria.openfx.ReadPDF.png */,
-				AC7F572F1DA40DA900939A29 /* fr.inria.openfx.ReadPDF.svg */,
+				AC7F57281DA40DA900939A29 /* io.github.opennucleon.openfx.OpenRaster.png */,
+				AC7F57291DA40DA900939A29 /* io.github.opennucleon.openfx.OpenRaster.svg */,
+				AC7F572A1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadCDR.png */,
+				AC7F572B1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadCDR.svg */,
+				AC7F572C1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadKrita.png */,
+				AC7F572D1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadKrita.svg */,
+				AC7F572E1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadPDF.png */,
+				AC7F572F1DA40DA900939A29 /* io.github.opennucleon.openfx.ReadPDF.svg */,
 				AC7F57301DA40DA900939A29 /* fx.h */,
 				AC7F57311DA40DA900939A29 /* Info.plist */,
 				AC7F57321DA40DA900939A29 /* Makefile */,
@@ -2239,8 +2239,8 @@
 				AC7F57471DA40DB300939A29 /* Edges.cpp */,
 				AC7F57481DA40DB300939A29 /* Extra.png */,
 				AC7F57491DA40DB300939A29 /* Extra.svg */,
-				AC7F574A1DA40DB300939A29 /* fr.inria.openfx.ReadMisc.png */,
-				AC7F574B1DA40DB300939A29 /* fr.inria.openfx.ReadMisc.svg */,
+				AC7F574A1DA40DB300939A29 /* io.github.opennucleon.openfx.ReadMisc.png */,
+				AC7F574B1DA40DB300939A29 /* io.github.opennucleon.openfx.ReadMisc.svg */,
 				AC7F574C1DA40DB300939A29 /* HaldCLUT */,
 				AC7F57531DA40DB300939A29 /* im6-mingw-utf8.diff */,
 				AC7F57541DA40DB300939A29 /* im6-mingw.patch */,
@@ -3275,7 +3275,7 @@
 				ACE3CB221BB7E19B0042BAF9 /* ofxMemory.h */,
 				ACE3CB231BB7E19B0042BAF9 /* ofxMessage.h */,
 				ACE3CB241BB7E19B0042BAF9 /* ofxMultiThread.h */,
-				ACE3CB251BB7E19B0042BAF9 /* ofxNatron.h */,
+				ACE3CB251BB7E19B0042BAF9 /* ofxNucleon.h */,
 				ACE3CB261BB7E19B0042BAF9 /* ofxOld.h */,
 				ACE3CB271BB7E19B0042BAF9 /* ofxOpenGLRender.h */,
 				ACE3CB281BB7E19B0042BAF9 /* ofxParam.h */,
@@ -3653,10 +3653,10 @@
 		ACE3CBC61BB7E19B0042BAF9 /* EXR */ = {
 			isa = PBXGroup;
 			children = (
-				ACE3CBC71BB7E19B0042BAF9 /* fr.inria.openfx.ReadEXR.png */,
-				ACE3CBC81BB7E19B0042BAF9 /* fr.inria.openfx.ReadEXR.svg */,
-				ACE3CBC91BB7E19B0042BAF9 /* fr.inria.openfx.WriteEXR.png */,
-				ACE3CBCA1BB7E19B0042BAF9 /* fr.inria.openfx.WriteEXR.svg */,
+				ACE3CBC71BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadEXR.png */,
+				ACE3CBC81BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadEXR.svg */,
+				ACE3CBC91BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteEXR.png */,
+				ACE3CBCA1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteEXR.svg */,
 				ACE3CBCB1BB7E19B0042BAF9 /* Info.plist */,
 				ACE3CBCC1BB7E19B0042BAF9 /* Makefile */,
 				ACE3CBCD1BB7E19B0042BAF9 /* PluginRegistration.cpp */,
@@ -3674,10 +3674,10 @@
 				ACE3CBD31BB7E19B0042BAF9 /* FFmpegCompat.h */,
 				ACE3CBD41BB7E19B0042BAF9 /* FFmpegFile.cpp */,
 				ACE3CBD51BB7E19B0042BAF9 /* FFmpegFile.h */,
-				ACE3CBD61BB7E19B0042BAF9 /* fr.inria.openfx.ReadFFmpeg.png */,
-				ACE3CBD71BB7E19B0042BAF9 /* fr.inria.openfx.ReadFFmpeg.svg */,
-				ACE3CBD81BB7E19B0042BAF9 /* fr.inria.openfx.WriteFFmpeg.png */,
-				ACE3CBD91BB7E19B0042BAF9 /* fr.inria.openfx.WriteFFmpeg.svg */,
+				ACE3CBD61BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadFFmpeg.png */,
+				ACE3CBD71BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadFFmpeg.svg */,
+				ACE3CBD81BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteFFmpeg.png */,
+				ACE3CBD91BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteFFmpeg.svg */,
 				ACE3CBDA1BB7E19B0042BAF9 /* Info.plist */,
 				ACE3CBDB1BB7E19B0042BAF9 /* Makefile */,
 				ACE3CBDC1BB7E19B0042BAF9 /* PluginRegistration.cpp */,
@@ -3795,14 +3795,14 @@
 		ACE3CC1A1BB7E19B0042BAF9 /* OIIO */ = {
 			isa = PBXGroup;
 			children = (
-				ACE3CC1B1BB7E19B0042BAF9 /* fr.inria.openfx.OIIOResize.png */,
-				ACE3CC1C1BB7E19B0042BAF9 /* fr.inria.openfx.OIIOResize.svg */,
-				ACE3CC1D1BB7E19B0042BAF9 /* fr.inria.openfx.OIIOText.png */,
-				ACE3CC1E1BB7E19B0042BAF9 /* fr.inria.openfx.OIIOText.svg */,
-				ACE3CC1F1BB7E19B0042BAF9 /* fr.inria.openfx.ReadOIIO.png */,
-				ACE3CC201BB7E19B0042BAF9 /* fr.inria.openfx.ReadOIIO.svg */,
-				ACE3CC211BB7E19B0042BAF9 /* fr.inria.openfx.WriteOIIO.png */,
-				ACE3CC221BB7E19B0042BAF9 /* fr.inria.openfx.WriteOIIO.svg */,
+				ACE3CC1B1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.OIIOResize.png */,
+				ACE3CC1C1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.OIIOResize.svg */,
+				ACE3CC1D1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.OIIOText.png */,
+				ACE3CC1E1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.OIIOText.svg */,
+				ACE3CC1F1BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadOIIO.png */,
+				ACE3CC201BB7E19B0042BAF9 /* io.github.opennucleon.openfx.ReadOIIO.svg */,
+				ACE3CC211BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteOIIO.png */,
+				ACE3CC221BB7E19B0042BAF9 /* io.github.opennucleon.openfx.WriteOIIO.svg */,
 				ACE3CC231BB7E19B0042BAF9 /* Info.plist */,
 				ACE3CC241BB7E19B0042BAF9 /* Makefile */,
 				ACE3CC251BB7E19B0042BAF9 /* OIIOResize.cpp */,
@@ -4558,7 +4558,7 @@
 				ACE3CDB01BB7E19C0042BAF9 /* ofxMemory.h */,
 				ACE3CDB11BB7E19C0042BAF9 /* ofxMessage.h */,
 				ACE3CDB21BB7E19C0042BAF9 /* ofxMultiThread.h */,
-				ACE3CDB31BB7E19C0042BAF9 /* ofxNatron.h */,
+				ACE3CDB31BB7E19C0042BAF9 /* ofxNucleon.h */,
 				ACE3CDB41BB7E19C0042BAF9 /* ofxOld.h */,
 				ACE3CDB51BB7E19C0042BAF9 /* ofxOpenGLRender.h */,
 				ACE3CDB61BB7E19C0042BAF9 /* ofxParam.h */,
@@ -4872,10 +4872,10 @@
 		ACE3CE3C1BB7E19C0042BAF9 /* PFM */ = {
 			isa = PBXGroup;
 			children = (
-				ACE3CE3D1BB7E19C0042BAF9 /* fr.inria.openfx.ReadPFM.png */,
-				ACE3CE3E1BB7E19C0042BAF9 /* fr.inria.openfx.ReadPFM.svg */,
-				ACE3CE3F1BB7E19C0042BAF9 /* fr.inria.openfx.WritePFM.png */,
-				ACE3CE401BB7E19C0042BAF9 /* fr.inria.openfx.WritePFM.svg */,
+				ACE3CE3D1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.ReadPFM.png */,
+				ACE3CE3E1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.ReadPFM.svg */,
+				ACE3CE3F1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.WritePFM.png */,
+				ACE3CE401BB7E19C0042BAF9 /* io.github.opennucleon.openfx.WritePFM.svg */,
 				ACE3CE411BB7E19C0042BAF9 /* Info.plist */,
 				ACE3CE421BB7E19C0042BAF9 /* Makefile */,
 				ACE3CE431BB7E19C0042BAF9 /* PluginRegistration.cpp */,
@@ -4890,8 +4890,8 @@
 		ACE3CE491BB7E19C0042BAF9 /* RunScript */ = {
 			isa = PBXGroup;
 			children = (
-				ACE3CE4A1BB7E19C0042BAF9 /* fr.inria.openfx.RunScript.png */,
-				ACE3CE4B1BB7E19C0042BAF9 /* fr.inria.openfx.RunScript.svg */,
+				ACE3CE4A1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.RunScript.png */,
+				ACE3CE4B1BB7E19C0042BAF9 /* io.github.opennucleon.openfx.RunScript.svg */,
 				ACE3CE4C1BB7E19C0042BAF9 /* Info.plist */,
 				ACE3CE4D1BB7E19C0042BAF9 /* Makefile */,
 				ACE3CE4E1BB7E19C0042BAF9 /* PluginRegistration.cpp */,
@@ -4905,8 +4905,8 @@
 		ACE3CE521BB7E19C0042BAF9 /* SeExpr */ = {
 			isa = PBXGroup;
 			children = (
-				ACE3CE531BB7E19C0042BAF9 /* fr.inria.openfx.SeExpr.png */,
-				ACE3CE541BB7E19C0042BAF9 /* fr.inria.openfx.SeExpr.svg */,
+				ACE3CE531BB7E19C0042BAF9 /* io.github.opennucleon.openfx.SeExpr.png */,
+				ACE3CE541BB7E19C0042BAF9 /* io.github.opennucleon.openfx.SeExpr.svg */,
 				ACE3CE551BB7E19C0042BAF9 /* Info.plist */,
 				ACE3CE561BB7E19C0042BAF9 /* Makefile */,
 				ACE3CE571BB7E19C0042BAF9 /* PluginRegistration.cpp */,
@@ -5843,7 +5843,7 @@
 					OFX_EXTENSIONS_TUTTLE,
 					"DEBUG=1",
 					OFX_IO_USING_OCIO,
-					OFX_EXTENSIONS_NATRON,
+					OFX_EXTENSIONS_NUCLEON,
 				);
 				HEADER_SEARCH_PATHS = (
 					"$(inherited)",
@@ -5922,7 +5922,7 @@
 					OFX_EXTENSIONS_NUKE,
 					OFX_EXTENSIONS_VEGAS,
 					OFX_EXTENSIONS_TUTTLE,
-					OFX_EXTENSIONS_NATRON,
+					OFX_EXTENSIONS_NUCLEON,
 					OFX_IO_USING_OCIO,
 				);
 				HEADER_SEARCH_PATHS = (
@@ -6018,7 +6018,7 @@
 					OFX_EXTENSIONS_TUTTLE,
 					"DEBUG=1",
 					OFX_IO_USING_OCIO,
-					OFX_EXTENSIONS_NATRON,
+					OFX_EXTENSIONS_NUCLEON,
 				);
 				HEADER_SEARCH_PATHS = (
 					"$(inherited)",
@@ -6085,7 +6085,7 @@
 					OFX_EXTENSIONS_NUKE,
 					OFX_EXTENSIONS_VEGAS,
 					OFX_EXTENSIONS_TUTTLE,
-					OFX_EXTENSIONS_NATRON,
+					OFX_EXTENSIONS_NUCLEON,
 					OFX_IO_USING_OCIO,
 				);
 				HEADER_SEARCH_PATHS = (
@@ -6153,7 +6153,7 @@
 					OFX_EXTENSIONS_TUTTLE,
 					"DEBUG=1",
 					OFX_IO_USING_OCIO,
-					OFX_EXTENSIONS_NATRON,
+					OFX_EXTENSIONS_NUCLEON,
 				);
 				HEADER_SEARCH_PATHS = (
 					"$(inherited)",
@@ -6215,7 +6215,7 @@
 					OFX_EXTENSIONS_NUKE,
 					OFX_EXTENSIONS_VEGAS,
 					OFX_EXTENSIONS_TUTTLE,
-					OFX_EXTENSIONS_NATRON,
+					OFX_EXTENSIONS_NUCLEON,
 					OFX_IO_USING_OCIO,
 				);
 				HEADER_SEARCH_PATHS = (
@@ -6281,7 +6281,7 @@
 					OFX_EXTENSIONS_NUKE,
 					OFX_EXTENSIONS_VEGAS,
 					OFX_EXTENSIONS_TUTTLE,
-					OFX_EXTENSIONS_NATRON,
+					OFX_EXTENSIONS_NUCLEON,
 					OFX_IO_USING_OCIO,
 					OFX_IO_MT_FFMPEG,
 				);
@@ -6321,7 +6321,7 @@
 					OFX_EXTENSIONS_NUKE,
 					OFX_EXTENSIONS_VEGAS,
 					OFX_EXTENSIONS_TUTTLE,
-					OFX_EXTENSIONS_NATRON,
+					OFX_EXTENSIONS_NUCLEON,
 					OFX_IO_USING_OCIO,
 					OFX_IO_MT_FFMPEG,
 				);

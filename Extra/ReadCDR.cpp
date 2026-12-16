@@ -35,7 +35,7 @@
 
 #define kPluginName "ReadCDR"
 #define kPluginGrouping "Image/Readers"
-#define kPluginIdentifier "fr.inria.openfx.ReadCDR"
+#define kPluginIdentifier "io.github.opennucleon.openfx.ReadCDR"
 #define kPluginVersionMajor 1
 #define kPluginVersionMinor 0
 #define kPluginEvaluation 50

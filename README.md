@@ -1,6 +1,6 @@
-# OpenFX-Arena [![GPL2 License](http://img.shields.io/:license-gpl2-blue.svg?style=flat-square)](https://github.com/NatronGitHub/openfx-arena/blob/master/LICENSE) [![Open Hub](https://www.openhub.net/p/openfx-arena/widgets/project_thin_badge?format=gif&ref=Thin+badge)](https://www.openhub.net/p/openfx-arena?ref=Thin+badge) [![Build Status](https://travis-ci.org/NatronGitHub/openfx-arena.svg)](https://travis-ci.org/NatronGitHub/openfx-arena)
+# OpenFX-Arena [![GPL2 License](http://img.shields.io/:license-gpl2-blue.svg?style=flat-square)](https://github.com/opennucleon/openfx-arena/blob/master/LICENSE) [![Open Hub](https://www.openhub.net/p/openfx-arena/widgets/project_thin_badge?format=gif&ref=Thin+badge)](https://www.openhub.net/p/openfx-arena?ref=Thin+badge) [![Build Status](https://travis-ci.org/opennucleon/openfx-arena.svg)](https://travis-ci.org/opennucleon/openfx-arena)
 
-A set of [OpenFX](http://openfx.sf.net) plugins designed for [Natron](https://natrongithub.github.io/).
+A set of [OpenFX](http://openfx.sf.net) plugins designed for [Nucleon](https://opennucleon.github.io/).
 
 ## Plugins
 
@@ -44,7 +44,7 @@ Optional *(must be built manually)*:
 
 Experimental:
 
- * RichText *(requires modifications to Natron)*
+ * RichText *(requires modifications to Nucleon)*
  * MidiIn
 
 ## Requirements
@@ -72,14 +72,14 @@ Experimental:
 ## Build
 
 ```
-git clone https://github.com/NatronGitHub/openfx-arena
+git clone https://github.com/opennucleon/openfx-arena
 cd openfx-arena
 git submodule update -i --recursive
 ```
 
 ### Makefiles
 
-This will build one OFX plugin bundle *(Arena.ofx)*. Only plugins included in the official Natron bundle are built.
+This will build one OFX plugin bundle *(Arena.ofx)*. Only plugins included in the official Nucleon bundle are built.
 
 Optional build options:
 
@@ -104,13 +104,13 @@ sudo cp -a */*-release/*.ofx.bundle /usr/OFX/Plugins/
 
 ### CMake
 
-This will build one OFX plugin bundle *(Arena.ofx)*. Only plugins included in the official Natron bundle are built.
+This will build one OFX plugin bundle *(Arena.ofx)*. Only plugins included in the official Nucleon bundle are built.
 
 Optional build options:
 
   * ``-DAUDIO=ON``: Enable ``AudioCurve``
   * ``-DRICHTEXT=ON``: Enable ``RichText`` *(WIP, only for developers)*
-  * ``-DBUNDLE_FONTS_CONF=ON``: Bundle fonts.conf *(If not using Natron and on Windows/macOS)*
+  * ``-DBUNDLE_FONTS_CONF=ON``: Bundle fonts.conf *(If not using Nucleon and on Windows/macOS)*
   * ``-DMAGICK_PKG_CONFIG=XXX``: Custom Magick++ pkg-config name
 
 ```

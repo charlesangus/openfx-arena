@@ -22,7 +22,7 @@
 #include "ofxsMacros.h"
 #include "ofxsMultiThread.h"
 #include "ofxsImageEffect.h"
-#include "ofxNatron.h"
+#include "ofxNucleon.h"
 #include <sstream>
 #include <iostream>
 #include <stdint.h>
@@ -157,7 +157,7 @@
 #define kParamOpenMPDefault false
 
 using namespace OFX;
-static bool gHostIsNatron = false;
+static bool gHostIsNucleon = false;
 static bool _hasOpenMP = false;
 
 class TextPlugin : public OFX::ImageEffect
@@ -284,7 +284,7 @@ TextPlugin::TextPlugin(OfxImageEffectHandle handle)
     if (fontID < fontCount) {
         _fontName->getOption(fontID, fontName);
         // cascade menu
-        if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNatron) {
+        if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNucleon) {
             fontName.erase(0,2);
         }
     }
@@ -295,7 +295,7 @@ TextPlugin::TextPlugin(OfxImageEffectHandle handle)
             std::string fontFound;
             _fontName->getOption(x, fontFound);
             // cascade menu
-            if (fontFound.length() > 2 && fontFound[1] == '/' && gHostIsNatron) {
+            if (fontFound.length() > 2 && fontFound[1] == '/' && gHostIsNucleon) {
                 fontFound.erase(0,2);
             }
             if (!fontFound.empty()) {
@@ -401,13 +401,13 @@ void TextPlugin::render(const OFX::RenderArguments &args)
         if (fontID < fontCount) {
             _fontName->getOption(fontID, font);
             // cascade menu
-            if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+            if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
                 font.erase(0,2);
             }
         }
     }
     // cascade menu
-    if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+    if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
         font.erase(0,2);
     }
     enableOpenMP_->getValueAtTime(args.time, enableOpenMP);
@@ -583,7 +583,7 @@ void TextPlugin::changedParam(const OFX::InstanceChangedArgs &args, const std::s
                 std::string fontName;
                 _fontName->getOption(fontID, fontName);
                 // cascade menu
-                if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNatron) {
+                if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNucleon) {
                     fontName.erase(0,2);
                 }
                 if ( !fontName.empty() ) {
@@ -661,8 +661,8 @@ void TextPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, Cont
     if (features.find("OpenMP") != std::string::npos)
         _hasOpenMP = true;
 
-    // natron?
-    gHostIsNatron = (OFX::getImageEffectHostDescription()->isNatron);
+    // nucleon?
+    gHostIsNucleon = (OFX::getImageEffectHostDescription()->isNucleon);
 
     // there has to be an input clip, even for generators
     ClipDescriptor* srcClip = desc.defineClip(kOfxImageEffectSimpleSourceClipName);
@@ -732,7 +732,7 @@ void TextPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, Cont
         ChoiceParamDescriptor *param = desc.defineChoiceParam(kParamFontName);
         param->setLabel(kParamFontNameLabel);
         param->setHint(kParamFontNameHint);
-        if (gHostIsNatron)
+        if (gHostIsNucleon)
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
 
         // Get all fonts
@@ -744,7 +744,7 @@ void TextPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, Cont
         for (size_t i=0;i<fontList;i++) {
             std::string fontItem;
             std::string fontName = fonts[i];
-            if (gHostIsNatron) {
+            if (gHostIsNucleon) {
                 fontItem=fontName[0];
                 fontItem.append("/"+fontName);
             }

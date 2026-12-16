@@ -46,7 +46,7 @@
 #endif
 #endif
 
-#include <ofxNatron.h>
+#include <ofxNucleon.h>
 #include "GenericReader.h"
 #include "GenericOCIO.h"
 #include "ofxsMacros.h"
@@ -55,7 +55,7 @@
 
 #define kPluginName "ReadPDF"
 #define kPluginGrouping "Image/Readers"
-#define kPluginIdentifier "fr.inria.openfx.ReadPDF"
+#define kPluginIdentifier "io.github.opennucleon.openfx.ReadPDF"
 #define kPluginVersionMajor 1
 #define kPluginVersionMinor 4
 #define kPluginEvaluation 50
@@ -82,7 +82,7 @@ namespace OCIO = OCIO_NAMESPACE;
 
 OFXS_NAMESPACE_ANONYMOUS_ENTER
 
-static bool gHostIsNatron = false;
+static bool gHostIsNucleon = false;
 
 class ReadPDFPlugin : public GenericReaderPlugin
 {
@@ -233,7 +233,7 @@ ReadPDFPlugin::getClipComponents(const OFX::ClipComponentsArguments& args, OFX::
 {
     assert(isMultiPlanar());
     clipComponents.setPassThroughClip(NULL, args.time, args.view);
-    if (imageLayers.size()>0 && gHostIsNatron) {
+    if (imageLayers.size()>0 && gHostIsNucleon) {
         for (int i = 0; i < (int)imageLayers.size(); i++) {
             std::string layerName;
             {
@@ -280,7 +280,7 @@ ReadPDFPlugin::decodePlane(const std::string& filename, OfxTime time, int /*view
     _dpi->getValueAtTime(time, dpi);
 
     int layer = 0;
-    if (gHostIsNatron) {
+    if (gHostIsNucleon) {
         OFX::MultiPlane::ImagePlaneDesc plane, pairedPlane;
         OFX::MultiPlane::ImagePlaneDesc::mapOFXComponentsTypeStringToPlanes(rawComponents, &plane, &pairedPlane);
 
@@ -550,7 +550,7 @@ void ReadPDFPluginFactory::describe(OFX::ImageEffectDescriptor &desc)
 /** @brief The describe in context function, passed a plugin descriptor and a context */
 void ReadPDFPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, ContextEnum context)
 {
-    gHostIsNatron = (OFX::getImageEffectHostDescription()->isNatron);
+    gHostIsNucleon = (OFX::getImageEffectHostDescription()->isNucleon);
 
     PageParamDescriptor *page = GenericReaderDescribeInContextBegin(desc, context, isVideoStreamPlugin(), kSupportsRGBA, kSupportsRGB,kSupportsXY, kSupportsAlpha, kSupportsTiles, false);
     {

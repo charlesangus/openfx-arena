@@ -27,7 +27,7 @@
 
 #include <iostream>
 
-#include "ofxNatron.h"
+#include "ofxNucleon.h"
 #include "GenericReader.h"
 #include "GenericOCIO.h"
 #include "ofxsMacros.h"
@@ -64,7 +64,7 @@ namespace OCIO = OCIO_NAMESPACE;
 
 OFXS_NAMESPACE_ANONYMOUS_ENTER
 
-static bool gHostIsNatron = false;
+static bool gHostIsNucleon = false;
 
 class ReadSVGPlugin : public GenericReaderPlugin
 {
@@ -175,7 +175,7 @@ ReadSVGPlugin::getClipComponents(const OFX::ClipComponentsArguments& args, OFX::
 {
     assert(isMultiPlanar());
     clipComponents.setPassThroughClip(NULL, args.time, args.view);
-    if (imageLayers.size()>0 && gHostIsNatron) {
+    if (imageLayers.size()>0 && gHostIsNucleon) {
         for (int i = 0; i < (int)imageLayers.size(); i++) {
             if (!imageLayers[i].empty()) {
 
@@ -217,7 +217,7 @@ ReadSVGPlugin::decodePlane(const std::string& filename, OfxTime time, int /*view
     }
 
     std::string layerID;
-    if (gHostIsNatron) {
+    if (gHostIsNucleon) {
         OFX::MultiPlane::ImagePlaneDesc plane, pairedPlane;
         OFX::MultiPlane::ImagePlaneDesc::mapOFXComponentsTypeStringToPlanes(rawComponents, &plane, &pairedPlane);
         layerID = plane.getPlaneLabel();
@@ -298,7 +298,7 @@ ReadSVGPlugin::decodePlane(const std::string& filename, OfxTime time, int /*view
         for (int x = 0; x < width; ++x) {
 #if 0
             // check on premulttest.svg that the raw data is premultiplied
-            // See also TestImageSVGPremult in Natron-Tests github repository.
+            // See also TestImageSVGPremult in Nucleon-Tests github repository.
             if (x == 200 && ((y % 50) == 25)) {
                 printf("x=%d y=%d r=%d g=%d b=%d a=%d\n", x, y, cdata[cdataOffset + 2], cdata[cdataOffset + 1], cdata[cdataOffset + 0], cdata[cdataOffset + 3]);
             }
@@ -466,7 +466,7 @@ void ReadSVGPluginFactory::describe(OFX::ImageEffectDescriptor &desc)
 /** @brief The describe in context function, passed a plugin descriptor and a context */
 void ReadSVGPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, ContextEnum context)
 {
-    gHostIsNatron = (OFX::getImageEffectHostDescription()->isNatron);
+    gHostIsNucleon = (OFX::getImageEffectHostDescription()->isNucleon);
 
     PageParamDescriptor *page = GenericReaderDescribeInContextBegin(desc, context, isVideoStreamPlugin(), kSupportsRGBA, kSupportsRGB, kSupportsXY,kSupportsAlpha, kSupportsTiles, false);
     {

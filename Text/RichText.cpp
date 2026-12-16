@@ -144,7 +144,7 @@ bool RichText::isRichText(const std::string &str,
     return result;
 }
 
-bool RichText::isNatronLegacyRichText(const std::string &str)
+bool RichText::isNucleonLegacyRichText(const std::string &str)
 {
     return RichText::startsWith(str, "<font");
 }
@@ -163,8 +163,8 @@ const std::string RichText::convertHtmlToMarkup(const std::string &str,
 {
     std::string result = str;
 
-    if (RichText::isNatronLegacyRichText(str)) {
-         std::cout << "\n\n==========> THIS VERSION OF NATRON HAS LIMITED SUPPORT FOR RICH TEXT !!!" << std::endl;
+    if (RichText::isNucleonLegacyRichText(str)) {
+         std::cout << "\n\n==========> THIS VERSION OF NUCLEON HAS LIMITED SUPPORT FOR RICH TEXT !!!" << std::endl;
     }
 
     std::cout << "\n\n==========> CONVERT HTML TO PANGO\n\nHTML SOURCE:\n\n" << result << std::endl;

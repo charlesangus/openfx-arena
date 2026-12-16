@@ -65,14 +65,14 @@ PLUGINOBJECTS += \
 RESOURCES = \
     ../Text/net.fxarena.openfx.Text.png \
     ../Text/net.fxarena.openfx.Text.svg \
-    ../Extra/fr.inria.openfx.ReadCDR.png \
-    ../Extra/fr.inria.openfx.ReadCDR.svg \
+    ../Extra/io.github.opennucleon.openfx.ReadCDR.png \
+    ../Extra/io.github.opennucleon.openfx.ReadCDR.svg \
     ../Extra/net.fxarena.openfx.ReadSVG.png \
     ../Extra/net.fxarena.openfx.ReadSVG.svg \
-    ../Extra/fr.inria.openfx.ReadKrita.png \
-    ../Extra/fr.inria.openfx.ReadKrita.svg \
-    ../Extra/fr.inria.openfx.OpenRaster.png \
-    ../Extra/fr.inria.openfx.OpenRaster.svg
+    ../Extra/io.github.opennucleon.openfx.ReadKrita.png \
+    ../Extra/io.github.opennucleon.openfx.ReadKrita.svg \
+    ../Extra/io.github.opennucleon.openfx.OpenRaster.png \
+    ../Extra/io.github.opennucleon.openfx.OpenRaster.svg
 
 ifeq ($(AUDIO), ON)
 RESOURCES += ../Audio/net.fxarena.openfx.AudioCurve.png
@@ -86,8 +86,8 @@ endif
 
 ifneq ($(LICENSE),COMMERCIAL)
 RESOURCES += \
-    ../Extra/fr.inria.openfx.ReadPDF.png \
-    ../Extra/fr.inria.openfx.ReadPDF.svg
+    ../Extra/io.github.opennucleon.openfx.ReadPDF.png \
+    ../Extra/io.github.opennucleon.openfx.ReadPDF.svg
 endif
 
 RESOURCES += \
@@ -117,8 +117,8 @@ RESOURCES += \
     ../Magick/net.fxarena.openfx.ReadPSD.svg \
     ../Magick/net.fxarena.openfx.Modulate.png \
     ../Magick/net.fxarena.openfx.Modulate.svg \
-    ../Magick/fr.inria.openfx.ReadMisc.png \
-    ../Magick/fr.inria.openfx.ReadMisc.svg \
+    ../Magick/io.github.opennucleon.openfx.ReadMisc.png \
+    ../Magick/io.github.opennucleon.openfx.ReadMisc.svg \
     ../Magick/net.fxarena.openfx.Texture.png \
     ../Magick/net.fxarena.openfx.Texture.svg \
     ../Magick/Morphology/net.fxarena.openfx.Morphology.png \

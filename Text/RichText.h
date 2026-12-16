@@ -184,8 +184,8 @@ public:
     static bool isRichText(const std::string &str,
                            bool strictMode = true);
 
-    /** @brief is string legacy Natron "rich text" html? */
-    static bool isNatronLegacyRichText(const std::string &str);
+    /** @brief is string legacy Nucleon "rich text" html? */
+    static bool isNucleonLegacyRichText(const std::string &str);
 
     /** @brief is string valid Pango markup? */
     static bool isMarkup(const std::string &str);

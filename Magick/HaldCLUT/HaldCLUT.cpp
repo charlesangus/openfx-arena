@@ -93,7 +93,7 @@ OFXS_NAMESPACE_ANONYMOUS_ENTER
 #define kParamCustomPathLabel "Custom Preset Path"
 #define kParamCustomPathHint "Add a custom path where the presets are located (or will be downloaded)."
 
-static bool gHostIsNatron = false;
+static bool gHostIsNucleon = false;
 
 bool
 existsFile(const std::string &filename)
@@ -440,7 +440,7 @@ HaldCLUTPluginFactory::describe(ImageEffectDescriptor &desc)
 void
 HaldCLUTPluginFactory::describeInContext(ImageEffectDescriptor &desc, ContextEnum context)
 {
-    gHostIsNatron = (getImageEffectHostDescription()->isNatron);
+    gHostIsNucleon = (getImageEffectHostDescription()->isNucleon);
 
     std::string filename;
     filename.append(desc.getPropertySet().propGetString(kOfxPluginPropFilePath, false));
@@ -456,13 +456,13 @@ HaldCLUTPluginFactory::describeInContext(ImageEffectDescriptor &desc, ContextEnu
         param->setLabel(kParamPresetLabel);
         param->setHint(kParamPresetHint);
         param->setDefault(kParamPresetDefault);
-        if (gHostIsNatron) {
+        if (gHostIsNucleon) {
             param->setCascading(getImageEffectHostDescription()->supportsCascadingChoices);
         }
         for (size_t i = 0; i < presets.size(); i++) {
             std::string presetTitle = presets[i][0];
             if (!presetTitle.empty()) {
-                if (gHostIsNatron) {
+                if (gHostIsNucleon) {
                     std::string tmp = presetTitle;
                     std::string presetCategory = presets[i][1];
                     if (presetCategory == "bw") {

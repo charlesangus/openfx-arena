@@ -21,7 +21,7 @@
 #include <zip.h>
 #include <libxml/xmlmemory.h>
 #include <libxml/parser.h>
-#include <ofxNatron.h>
+#include <ofxNucleon.h>
 #include "GenericReader.h"
 #include "GenericOCIO.h"
 #include "ofxsMacros.h"
@@ -31,7 +31,7 @@
 
 #define kPluginName "OpenRaster"
 #define kPluginGrouping "Image/Readers"
-#define kPluginIdentifier "fr.inria.openfx.OpenRaster"
+#define kPluginIdentifier "io.github.opennucleon.openfx.OpenRaster"
 #define kPluginVersionMajor 2
 #define kPluginVersionMinor 1
 #define kPluginEvaluation 50
@@ -52,7 +52,7 @@ namespace OCIO = OCIO_NAMESPACE;
 
 OFXS_NAMESPACE_ANONYMOUS_ENTER
 
-static bool gHostIsNatron = false;
+static bool gHostIsNucleon = false;
 
 class OpenRasterPlugin : public GenericReaderPlugin
 {
@@ -277,7 +277,7 @@ OpenRasterPlugin::getClipComponents(const OFX::ClipComponentsArguments& args, OF
 {
     assert(isMultiPlanar());
     clipComponents.setPassThroughClip(NULL, args.time, args.view);
-    if (imageLayers.size()>0 && gHostIsNatron) {
+    if (imageLayers.size()>0 && gHostIsNucleon) {
         for (int i = 0; i < (int)imageLayers.size(); i++) {
             std::string layerName;
             {
@@ -317,7 +317,7 @@ OpenRasterPlugin::decodePlane(const std::string& filename, OfxTime /*time*/, int
     }
 
     int layer = 0;
-    if (gHostIsNatron) {
+    if (gHostIsNucleon) {
 
         OFX::MultiPlane::ImagePlaneDesc plane, pairedPlane;
         OFX::MultiPlane::ImagePlaneDesc::mapOFXComponentsTypeStringToPlanes(rawComponents, &plane, &pairedPlane);
@@ -549,7 +549,7 @@ void OpenRasterPluginFactory::describe(OFX::ImageEffectDescriptor &desc)
 /** @brief The describe in context function, passed a plugin descriptor and a context */
 void OpenRasterPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, ContextEnum context)
 {
-    gHostIsNatron = (OFX::getImageEffectHostDescription()->isNatron);
+    gHostIsNucleon = (OFX::getImageEffectHostDescription()->isNucleon);
     PageParamDescriptor *page = GenericReaderDescribeInContextBegin(desc, context, isVideoStreamPlugin(), kSupportsRGBA, kSupportsRGB, kSupportsXY,kSupportsAlpha, kSupportsTiles, true);
     GenericReaderDescribeInContextEnd(desc, context, page, "sRGB", "scene_linear");
 }

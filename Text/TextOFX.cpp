@@ -22,7 +22,7 @@
 
 #include "ofxsMacros.h"
 #include "ofxsImageEffect.h"
-#include "ofxNatron.h"
+#include "ofxNucleon.h"
 #include "ofxsTransform3x3.h"
 #include "ofxsTransformInteract.h"
 
@@ -228,7 +228,7 @@
 #define kParamGeneratorRangeHint "Time domain."
 
 using namespace OFX;
-static bool gHostIsNatron = false;
+static bool gHostIsNucleon = false;
 
 static
 bool stringCompare(const std::string & l, const std::string & r) {
@@ -498,7 +498,7 @@ TextFXPlugin::TextFXPlugin(OfxImageEffectHandle handle)
 
     _fcConfig = FcInitLoadConfigAndFonts();
 
-    _genFonts(_fontName, _fontOverride, false, _fcConfig, gHostIsNatron, kParamFontNameDefault, kParamFontNameAltDefault);
+    _genFonts(_fontName, _fontOverride, false, _fcConfig, gHostIsNucleon, kParamFontNameDefault, kParamFontNameAltDefault);
 
     // Setup selected font
     std::string font, fontName;
@@ -509,7 +509,7 @@ TextFXPlugin::TextFXPlugin(OfxImageEffectHandle handle)
     if (fontID < fontCount) {
         _fontName->getOption(fontID, fontName);
         // cascade menu
-        if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNatron) {
+        if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNucleon) {
             fontName.erase(0,2);
         }
     }
@@ -520,7 +520,7 @@ TextFXPlugin::TextFXPlugin(OfxImageEffectHandle handle)
             std::string fontFound;
             _fontName->getOption(x, fontFound);
             // cascade menu
-            if (fontFound.length() > 2 && fontFound[1] == '/' && gHostIsNatron) {
+            if (fontFound.length() > 2 && fontFound[1] == '/' && gHostIsNucleon) {
                 fontFound.erase(0,2);
             }
             if (!fontFound.empty()) {
@@ -739,13 +739,13 @@ void TextFXPlugin::render(const OFX::RenderArguments &args)
         if (fontID < fontCount) {
             _fontName->getOption(fontID, font);
             // cascade menu
-            if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+            if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
                 font.erase(0,2);
             }
        }
     }
     // cascade menu
-    if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+    if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
         font.erase(0,2);
     }
     _justify->getValueAtTime(args.time, justify);
@@ -1221,7 +1221,7 @@ void TextFXPlugin::changedParam(const OFX::InstanceChangedArgs &args, const std:
                 std::string fontName;
                 _fontName->getOption(fontID, fontName);
                 // cascade menu
-                if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNatron) {
+                if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNucleon) {
                     fontName.erase(0,2);
                 }
                 if ( !fontName.empty() ) {
@@ -1237,7 +1237,7 @@ void TextFXPlugin::changedParam(const OFX::InstanceChangedArgs &args, const std:
         if (fontID < fontCount) {
             _fontName->getOption(fontID, font);
             // cascade menu
-            if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+            if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
                 font.erase(0,2);
             }
         }
@@ -1245,7 +1245,7 @@ void TextFXPlugin::changedParam(const OFX::InstanceChangedArgs &args, const std:
         if ( font.empty() ) {
             font = kParamFontNameDefault;
         }
-        _genFonts(_fontName, _fontOverride, false, _fcConfig, gHostIsNatron, font, kParamFontNameAltDefault);
+        _genFonts(_fontName, _fontOverride, false, _fcConfig, gHostIsNucleon, font, kParamFontNameAltDefault);
     } else if (paramName == kParamSubtitleFile) {
         loadSRT(); // load subtitle
     }
@@ -1297,13 +1297,13 @@ bool TextFXPlugin::getRegionOfDefinition(const OFX::RegionOfDefinitionArguments 
             if (fontID < fontCount) {
                 _fontName->getOption(fontID, font);
                 // cascade menu
-                if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+                if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
                     font.erase(0,2);
                 }
             }
         }
         // cascade menu
-        if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+        if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
             font.erase(0,2);
         }
 
@@ -1449,8 +1449,8 @@ void TextFXPluginFactory::describe(OFX::ImageEffectDescriptor &desc)
 /** @brief The describe in context function, passed a plugin descriptor and a context */
 void TextFXPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, ContextEnum context)
 {
-    // natron?
-    gHostIsNatron = (OFX::getImageEffectHostDescription()->isNatron);
+    // nucleon?
+    gHostIsNucleon = (OFX::getImageEffectHostDescription()->isNucleon);
 
     // there has to be an input clip, even for generators
     ClipDescriptor* srcClip = desc.defineClip(kOfxImageEffectSimpleSourceClipName);
@@ -1620,7 +1620,7 @@ void TextFXPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, Co
         ChoiceParamDescriptor *param = desc.defineChoiceParam(kParamFontName);
         param->setLabel(kParamFontNameLabel);
         param->setHint(kParamFontNameHint);
-        if (gHostIsNatron) {
+        if (gHostIsNucleon) {
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
         }
         std::list<std::string>::const_iterator font;
@@ -1632,7 +1632,7 @@ void TextFXPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, Co
             std::string fontName = *font;
             if (!fontName.empty()) {
                 std::string fontItem;
-                if (gHostIsNatron) {
+                if (gHostIsNucleon) {
                     fontItem=fontName[0];
                     fontItem.append("/" + fontName);
                 } else {

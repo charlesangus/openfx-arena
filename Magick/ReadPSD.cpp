@@ -30,7 +30,7 @@
 #define CMS_NO_REGISTER_KEYWORD
 #include <lcms2.h>
 #include <dirent.h>
-#include <ofxNatron.h>
+#include <ofxNucleon.h>
 #include <cstring>
 
 #define kPluginName "ReadPSD"
@@ -110,7 +110,7 @@ namespace OCIO = OCIO_NAMESPACE;
 
 OFXS_NAMESPACE_ANONYMOUS_ENTER
 
-static bool gHostIsNatron   = false;
+static bool gHostIsNucleon   = false;
 
 void _setupChoice(OFX::ChoiceParam *visible, OFX::StringParam *hidden) {
     std::string cString, cCombo;
@@ -345,7 +345,7 @@ void ReadPSDPlugin::restoreStateFromParams()
 
 void ReadPSDPlugin::genLayerMenu()
 {
-    if (gHostIsNatron) {
+    if (gHostIsNucleon) {
         _imageLayer->resetOptions();
         int startLayer = 0;
         if (!_psd.empty() && _psd[0].format() == "Adobe Photoshop bitmap") {
@@ -370,7 +370,7 @@ OfxStatus ReadPSDPlugin::getClipComponents(const OFX::ClipComponentsArguments& a
 
     assert(isMultiPlanar());
     clipComponents.setPassThroughClip(NULL, args.time, args.view);
-    if (_psd.size()>0 && gHostIsNatron) { // what about nuke?
+    if (_psd.size()>0 && gHostIsNucleon) { // what about nuke?
         int startLayer = 0;
         if (!_psd.empty() && _psd[0].format() == "Adobe Photoshop bitmap")
             startLayer++; // first layer in a PSD is a comp
@@ -481,7 +481,7 @@ void ReadPSDPlugin::decodePlane(const std::string& filename, OfxTime time, int /
     // color management
     if (color && _hasLCMS) {
         // cascade menu
-        if (gHostIsNatron) {
+        if (gHostIsNucleon) {
             iccProfileIn.erase(0,2);
             iccProfileOut.erase(0,2);
             iccProfileRGB.erase(0,2);
@@ -802,7 +802,7 @@ void ReadPSDPluginFactory::describe(OFX::ImageEffectDescriptor &desc)
 /** @brief The describe in context function, passed a plugin descriptor and a context */
 void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, ContextEnum context)
 {
-    gHostIsNatron = (OFX::getImageEffectHostDescription()->isNatron);
+    gHostIsNucleon = (OFX::getImageEffectHostDescription()->isNucleon);
 
     PageParamDescriptor *page = GenericReaderDescribeInContextBegin(desc, context, isVideoStreamPlugin(), kSupportsRGBA, kSupportsRGB, kSupportsXY, kSupportsAlpha, kSupportsTiles, false);
     {
@@ -810,7 +810,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
         param->setLabel(kParamImageLayerLabel);
         param->setHint(kParamImageLayerHint);
         param->appendOption("Default");
-        param->appendOption("Layer 1"); // for non-natron:
+        param->appendOption("Layer 1"); // for non-nucleon:
         param->appendOption("Layer 2");
         param->appendOption("Layer 3");
         param->appendOption("Layer 4");
@@ -837,7 +837,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
     }
     {
         ChoiceParamDescriptor* param = desc.defineChoiceParam(kParamICCRGB);
-        if (gHostIsNatron)
+        if (gHostIsNucleon)
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
         param->setLabel(kParamICCRGBLabel);
         param->setHint(kParamICCRGBHint);
@@ -848,7 +848,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
         for (unsigned int i = 0;i < profilesRGB.size();i++) {
             std::string proItem;
             std::string proName = profilesRGB[i];
-            if (gHostIsNatron) {
+            if (gHostIsNucleon) {
                 proItem=proName[0];
                 proItem.append("/"+proName);
             }
@@ -866,7 +866,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
     }
     {
         ChoiceParamDescriptor* param = desc.defineChoiceParam(kParamICCCMYK);
-        if (gHostIsNatron)
+        if (gHostIsNucleon)
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
         param->setLabel(kParamICCCMYKLabel);
         param->setHint(kParamICCCMYKHint);
@@ -877,7 +877,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
         for (unsigned int i = 0;i < profilesCMYK.size();i++) {
             std::string proItem;
             std::string proName = profilesCMYK[i];
-            if (gHostIsNatron) {
+            if (gHostIsNucleon) {
                 proItem=proName[0];
                 proItem.append("/"+proName);
             }
@@ -895,7 +895,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
     }
     {
         ChoiceParamDescriptor* param = desc.defineChoiceParam(kParamICCGRAY);
-        if (gHostIsNatron)
+        if (gHostIsNucleon)
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
         param->setLabel(kParamICCGRAYLabel);
         param->setHint(kParamICCGRAYHint);
@@ -906,7 +906,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
         for (unsigned int i = 0;i < profilesGRAY.size();i++) {
             std::string proItem;
             std::string proName = profilesGRAY[i];
-            if (gHostIsNatron) {
+            if (gHostIsNucleon) {
                 proItem=proName[0];
                 proItem.append("/"+proName);
             }
@@ -943,7 +943,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
     }
     {
         ChoiceParamDescriptor* param = desc.defineChoiceParam(kParamICCIn);
-        if (gHostIsNatron)
+        if (gHostIsNucleon)
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
         param->setLabel(kParamICCInLabel);
         param->setHint(kParamICCInHint);
@@ -953,7 +953,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
         for (unsigned int i = 0;i < profilesIn.size();i++) {
             std::string proItem;
             std::string proName = profilesIn[i];
-            if (gHostIsNatron) {
+            if (gHostIsNucleon) {
                 proItem=proName[0];
                 proItem.append("/"+proName);
             }
@@ -965,7 +965,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
     }
     {
         ChoiceParamDescriptor* param = desc.defineChoiceParam(kParamICCOut);
-        if (gHostIsNatron)
+        if (gHostIsNucleon)
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
         param->setLabel(kParamICCOutLabel);
         param->setHint(kParamICCOutHint);
@@ -976,7 +976,7 @@ void ReadPSDPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
         for (unsigned int i = 0;i < profilesOut.size();i++) {
             std::string proItem;
             std::string proName = profilesOut[i];
-            if (gHostIsNatron) {
+            if (gHostIsNucleon) {
                 proItem=proName[0];
                 proItem.append("/"+proName);
             }

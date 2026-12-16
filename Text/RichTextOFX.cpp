@@ -27,7 +27,7 @@
 #define kPluginVersionMajor 0
 #define kPluginVersionMinor 8
 #define kPluginGrouping "Draw"
-#define kPluginDescription "OpenFX Rich Text Generator for Natron.\n\nUnder development, require changes in Natron to work as intended."
+#define kPluginDescription "OpenFX Rich Text Generator for Nucleon.\n\nUnder development, require changes in Nucleon to work as intended."
 
 #define kSupportsTiles 0
 #define kSupportsMultiResolution 0
@@ -361,7 +361,7 @@ void RichTextPluginFactory::describeInContext(ImageEffectDescriptor &desc,
         param->setLabel(kParamHTMLLabel);
         param->setHint(kParamHTMLHint);
         param->setStringType(eStringTypeRichTextFormat);
-        param->setAnimates(false); // Disable for now, don't work on Natron 2.3.15, need modifications
+        param->setAnimates(false); // Disable for now, don't work on Nucleon 2.3.15, need modifications
         param->setDefault(kParamHTMLDefault);
         if (page) {
             page->addChild(*param);

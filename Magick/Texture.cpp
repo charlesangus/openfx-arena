@@ -21,7 +21,7 @@
 #include "ofxsMacros.h"
 #include "ofxsMultiThread.h"
 #include "ofxsImageEffect.h"
-#include "ofxNatron.h"
+#include "ofxNucleon.h"
 #include <iostream>
 #include <mutex>
 
@@ -75,7 +75,7 @@
 #define kParamGeneratorRangeHint "Time domain."
 
 using namespace OFX;
-static bool gHostIsNatron = false;
+static bool gHostIsNucleon = false;
 static bool _hasOpenMP = false;
 
 static unsigned int hash(unsigned int a)
@@ -379,7 +379,7 @@ void TexturePluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
     if (features.find("OpenMP") != std::string::npos)
         _hasOpenMP = true;
 
-    gHostIsNatron = (OFX::getImageEffectHostDescription()->isNatron);
+    gHostIsNucleon = (OFX::getImageEffectHostDescription()->isNucleon);
 
     // there has to be an input clip, even for generators
     ClipDescriptor* srcClip = desc.defineClip(kOfxImageEffectSimpleSourceClipName);
@@ -403,7 +403,7 @@ void TexturePluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, C
         ChoiceParamDescriptor *param = desc.defineChoiceParam(kParamEffect);
         param->setLabel(kParamEffectLabel);
         param->setHint(kParamEffectHint);
-        if (gHostIsNatron) {
+        if (gHostIsNucleon) {
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
             param->appendOption("Plasma/Regular");
             param->appendOption("Plasma/Fractal");

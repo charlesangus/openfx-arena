@@ -29,7 +29,7 @@
 
 #define kPluginName "ReadKrita"
 #define kPluginGrouping "Image/Readers"
-#define kPluginIdentifier "fr.inria.openfx.ReadKrita"
+#define kPluginIdentifier "io.github.opennucleon.openfx.ReadKrita"
 #define kPluginVersionMajor 2
 #define kPluginVersionMinor 0
 #define kPluginEvaluation 50

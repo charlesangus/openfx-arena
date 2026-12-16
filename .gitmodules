@@ -1,6 +1,6 @@
 [submodule "OpenFX"]
 	path = OpenFX
-	url = https://github.com/NatronGitHub/openfx.git
+	url = https://github.com/charlesangus/openfx-natron.git
 [submodule "SupportExt"]
 	path = SupportExt
 	url = https://github.com/charlesangus/openfx-supportext.git

@@ -60,8 +60,8 @@ RESOURCES = \
     net.fxarena.openfx.ReadPSD.svg \
     net.fxarena.openfx.Modulate.png \
     net.fxarena.openfx.Modulate.svg \
-    fr.inria.openfx.ReadMisc.png \
-    fr.inria.openfx.ReadMisc.svg \
+    io.github.opennucleon.openfx.ReadMisc.png \
+    io.github.opennucleon.openfx.ReadMisc.svg \
     net.fxarena.openfx.MagickText.png \
     net.fxarena.openfx.MagickText.svg \
     net.fxarena.openfx.Texture.png \

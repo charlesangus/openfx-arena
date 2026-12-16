@@ -24,7 +24,7 @@
 #include <iostream>
 #include <stdint.h>
 #include <cmath>
-#include "ofxNatron.h"
+#include "ofxNucleon.h"
 #include <cstring>
 
 #define kPluginName "PolaroidOFX"
@@ -74,7 +74,7 @@
 #define kParamOpenMPDefault false
 
 using namespace OFX;
-static bool gHostIsNatron = false;
+static bool gHostIsNucleon = false;
 static bool _hasOpenMP = false;
 
 class PolaroidPlugin : public OFX::ImageEffect
@@ -139,7 +139,7 @@ PolaroidPlugin::PolaroidPlugin(OfxImageEffectHandle handle)
         if (fontID < fontCount) {
             _fontName->getOption(fontID, fontName);
             // cascade menu
-            if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNatron) {
+            if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNucleon) {
                 fontName.erase(0,2);
             }
         }
@@ -150,7 +150,7 @@ PolaroidPlugin::PolaroidPlugin(OfxImageEffectHandle handle)
                 std::string fontFound;
                 _fontName->getOption(x, fontFound);
                 // cascade menu
-                if (fontFound.length() > 2 && fontFound[1] == '/' && gHostIsNatron) {
+                if (fontFound.length() > 2 && fontFound[1] == '/' && gHostIsNucleon) {
                     fontFound.erase(0,2);
                 }
                if (fontFound == font) {
@@ -248,13 +248,13 @@ void PolaroidPlugin::render(const OFX::RenderArguments &args)
         if (fontID < fontCount) {
             _fontName->getOption(fontID, font);
             // cascade menu
-            if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+            if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
                 font.erase(0,2);
             }
         }
     }
     // cascade menu
-    if (font.length() > 2 && font[1] == '/' && gHostIsNatron) {
+    if (font.length() > 2 && font[1] == '/' && gHostIsNucleon) {
         font.erase(0,2);
     }
     enableOpenMP_->getValueAtTime(args.time, enableOpenMP);
@@ -339,7 +339,7 @@ void PolaroidPlugin::changedParam(const OFX::InstanceChangedArgs &args, const st
                 std::string fontName;
                 _fontName->getOption(fontID, fontName);
                 // cascade menu
-                if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNatron) {
+                if (fontName.length() > 2 && fontName[1] == '/' && gHostIsNucleon) {
                     fontName.erase(0,2);
                 }
                 if ( !fontName.empty() ) {
@@ -399,7 +399,7 @@ void PolaroidPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, 
     if (features.find("OpenMP") != std::string::npos)
         _hasOpenMP = true;
 
-    gHostIsNatron = (OFX::getImageEffectHostDescription()->isNatron);
+    gHostIsNucleon = (OFX::getImageEffectHostDescription()->isNucleon);
 
     // create the mandated source clip
     ClipDescriptor *srcClip = desc.defineClip(kOfxImageEffectSimpleSourceClipName);
@@ -437,7 +437,7 @@ void PolaroidPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, 
         ChoiceParamDescriptor *param = desc.defineChoiceParam(kParamFontName);
         param->setLabel(kParamFontNameLabel);
         param->setHint(kParamFontNameHint);
-        if (gHostIsNatron)
+        if (gHostIsNucleon)
             param->setCascading(OFX::getImageEffectHostDescription()->supportsCascadingChoices);
 
         // Get all fonts
@@ -449,7 +449,7 @@ void PolaroidPluginFactory::describeInContext(OFX::ImageEffectDescriptor &desc, 
         for (size_t i=0;i<fontList;i++) {
             std::string fontItem;
             std::string fontName = fonts[i];
-            if (gHostIsNatron) {
+            if (gHostIsNucleon) {
                 fontItem=fontName[0];
                 fontItem.append("/"+fontName);
             }

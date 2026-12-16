@@ -21,19 +21,19 @@ PLUGINOBJECTS += \
     SequenceParsing.o
 
 RESOURCES = \
-    fr.inria.openfx.ReadCDR.png \
-    fr.inria.openfx.ReadCDR.svg \
+    io.github.opennucleon.openfx.ReadCDR.png \
+    io.github.opennucleon.openfx.ReadCDR.svg \
     net.fxarena.openfx.ReadSVG.png \
     net.fxarena.openfx.ReadSVG.svg \
-    fr.inria.openfx.ReadKrita.png \
-    fr.inria.openfx.ReadKrita.svg \
-    fr.inria.openfx.OpenRaster.png \
-    fr.inria.openfx.OpenRaster.svg
+    io.github.opennucleon.openfx.ReadKrita.png \
+    io.github.opennucleon.openfx.ReadKrita.svg \
+    io.github.opennucleon.openfx.OpenRaster.png \
+    io.github.opennucleon.openfx.OpenRaster.svg
 
 ifneq ($(LICENSE),COMMERCIAL)
 RESOURCES += \
-    fr.inria.openfx.ReadPDF.png \
-    fr.inria.openfx.ReadPDF.svg
+    io.github.opennucleon.openfx.ReadPDF.png \
+    io.github.opennucleon.openfx.ReadPDF.svg
 endif
 
 SRCDIR = ..
