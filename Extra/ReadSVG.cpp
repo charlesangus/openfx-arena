@@ -298,7 +298,7 @@ ReadSVGPlugin::decodePlane(const std::string& filename, OfxTime time, int /*view
         for (int x = 0; x < width; ++x) {
 #if 0
             // check on premulttest.svg that the raw data is premultiplied
-            // See also TestImageSVGPremult in Nucleon-Tests github repository.
+            // See also TestImageSVGPremult in Natron-Tests github repository.
             if (x == 200 && ((y % 50) == 25)) {
                 printf("x=%d y=%d r=%d g=%d b=%d a=%d\n", x, y, cdata[cdataOffset + 2], cdata[cdataOffset + 1], cdata[cdataOffset + 0], cdata[cdataOffset + 3]);
             }

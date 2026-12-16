@@ -14,20 +14,26 @@
 
 skip tools/rename/**
 
-# Submodule URLs must keep resolving until the repositories move to the new
-# organisation, so the rename leaves them to a hand edit.
-skip .gitmodules
-
 line \(C\)\s*[0-9]{4}(?:-[0-9]{4})?,?\s+The Natron [Dd]evelopers
 line INRIA and [0-9]{4}-[0-9]{4} The Natron [Dd]evelopers
 line \bis a fork of Natron\b
 line \bupstream Natron\b
 line https?://github\.com/MrKepzie/Natron[^\s"'<>)\]]*
 line https?://github\.com/NatronGitHub/Natron/(?:issues|commit|pull|files|blob)/[^\s"'<>)\]]*
-line (?:\bgithub\.com/)?\bNatronGitHub/(?:openfx-gmic|natron-plugins|openfx(?![\w-]))[^\s"'<>)\]]*
-hold (?<!<)https?://(?:[\w-]+\.)*natron\.(?:readthedocs\.(?:io|org)|fr)\b[^\s"'<>)\]]*
+# Upstream issue numbers and commits do not exist in the forks.
+line https?://github\.com/NatronGitHub/[\w.-]+/(?:issues|commit|pull)/[^\s"'<>)\]]*
+# Repositories with no fork, so no counterpart in the new organisation.
+line (?:\bgithub\.com/)?\bNatronGitHub/(?:openfx-gmic|natron-plugins|tinydir|openfx(?![\w-]))[^\s"'<>)\]]*
+line (?:\bNatronGitHub/)?\bNatron-Tests\b[^\s"'<>)\]]*
+
+hold (?<!<)https?://(?:[\w-]+\.)*natron\.(?:readthedocs\.(?:io|org)|inria\.fr|fr)\b[^\s"'<>)\]]*
 hold https?://discuss\.pixls\.us/c/software/natron[^\s"'<>)\]]*
 hold (?i)https?://(?:repology\.org/(?:project|badge/[\w-]+)/natron|www\.openhub\.net/p/natron)\b[^\s"'<>)\]]*
+
+# Submodule URLs name the current fork repositories until they move to the new
+# organisation. They stay as they are; the guard keeps reporting openfx-natron
+# so its URL gets the hand edit after the move.
+hold \bcharlesangus/openfx-(?:natron|io|supportext)(?![\w-])[^\s"'<>)\]]*
 
 # The HaldCLUT plug-in downloads its LUTs from this repository at run time, and
 # it has no fork that moves to the new organisation.
